@@ -1,0 +1,6 @@
+@SalaryIntegration_HostAddress = http://localhost:5023
+
+GET {{SalaryIntegration_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

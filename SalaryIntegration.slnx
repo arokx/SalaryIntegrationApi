@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../Models/Models.csproj" />
+  <Project Path="../Orchestrator/Orchestrator.csproj" />
+  <Project Path="../Repositories/Repositories.csproj" />
+  <Project Path="../Services/Services.csproj" />
+  <Project Path="SalaryIntegration.csproj" />
+</Solution>
